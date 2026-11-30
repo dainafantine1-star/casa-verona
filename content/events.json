@@ -1803,5 +1803,36 @@
   "houseTour": {
     "src": "assets/casa-verona-tour.mp4",
     "poster": "assets/casa-verona-tour-poster.webp"
-  }
+  },
+  "spaceVideos": [
+    {
+      "id": "cerimonia",
+      "title": "Cerimônia ao ar livre",
+      "description": "O jardim recebe o seu sim.",
+      "src": "assets/d-i-1LwYFykg91wfYxLRHkQ_BCqUfrrN7ZwHy-web.mp4",
+      "poster": "assets/casa-verona-cerimonia-poster.webp"
+    },
+    {
+      "id": "tour",
+      "title": "Um passeio pela casa",
+      "description": "Conheça os ambientes antes da visita.",
+      "src": "assets/casa-verona-tour.mp4",
+      "poster": "assets/casa-verona-espacos-poster.webp"
+    },
+    {
+      "id": "bastidores",
+      "title": "A casa se prepara",
+      "description": "Os cuidados antes de cada celebração.",
+      "src": "assets/casa-verona-bastidores.mp4",
+      "poster": "assets/casa-verona-bastidores-poster.webp",
+      "driveId": "1oiwuxZjelA5t75OygEiCl38hjUbv-cg8"
+    },
+    {
+      "id": "celebracao",
+      "title": "Celebrações na Casa Verona",
+      "description": "Os encontros e os detalhes de um grande dia.",
+      "src": "assets/a-r-1KoRl0gmoEAeohxztC-hpRM6c7tOFGR5n-web.mp4",
+      "poster": "assets/casa-verona-celebracao-poster.webp"
+    }
+  ]
 }
