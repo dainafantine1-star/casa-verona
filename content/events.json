@@ -1797,42 +1797,79 @@
     }
   ],
   "heroVideo": {
-    "src": "assets/casa-verona-capa.mp4",
-    "poster": "assets/casa-verona-tour-poster.webp"
-  },
-  "houseTour": {
-    "src": "assets/casa-verona-tour.mp4",
-    "poster": "assets/casa-verona-tour-poster.webp"
+    "src": "assets/verona-home-ambientes.mp4",
+    "poster": "assets/verona-ambiente-0474-poster.webp"
   },
   "spaceVideos": [
     {
-      "id": "cerimonia",
-      "title": "Cerimônia ao ar livre",
-      "description": "O jardim recebe o seu sim.",
-      "src": "assets/d-i-1LwYFykg91wfYxLRHkQ_BCqUfrrN7ZwHy-web.mp4",
-      "poster": "assets/casa-verona-cerimonia-poster.webp"
+      "id": "0474",
+      "title": "Fachada e jardim",
+      "description": "O primeiro olhar para a Casa Verona.",
+      "src": "assets/verona-ambiente-0474.mp4",
+      "poster": "assets/verona-ambiente-0474-poster.webp"
     },
     {
-      "id": "tour",
-      "title": "Um passeio pela casa",
-      "description": "Conheça os ambientes antes da visita.",
-      "src": "assets/casa-verona-tour.mp4",
-      "poster": "assets/casa-verona-espacos-poster.webp"
+      "id": "0470",
+      "title": "Pátio coberto",
+      "description": "Uma vista do pátio e da área externa.",
+      "src": "assets/verona-ambiente-0470.mp4",
+      "poster": "assets/verona-ambiente-0470-poster.webp"
     },
     {
-      "id": "bastidores",
-      "title": "A casa se prepara",
-      "description": "Os cuidados antes de cada celebração.",
-      "src": "assets/casa-verona-bastidores.mp4",
-      "poster": "assets/casa-verona-bastidores-poster.webp",
-      "driveId": "1oiwuxZjelA5t75OygEiCl38hjUbv-cg8"
+      "id": "0483",
+      "title": "Jardim da casa",
+      "description": "Verde e cantinhos para os encontros.",
+      "src": "assets/verona-ambiente-0483.mp4",
+      "poster": "assets/verona-ambiente-0483-poster.webp"
     },
     {
-      "id": "celebracao",
-      "title": "Celebrações na Casa Verona",
-      "description": "Os encontros e os detalhes de um grande dia.",
-      "src": "assets/a-r-1KoRl0gmoEAeohxztC-hpRM6c7tOFGR5n-web.mp4",
-      "poster": "assets/casa-verona-celebracao-poster.webp"
+      "id": "0548",
+      "title": "A fonte e a fachada",
+      "description": "Os detalhes que recebem você na chegada.",
+      "src": "assets/verona-ambiente-0548.mp4",
+      "poster": "assets/verona-ambiente-0548-poster.webp"
+    },
+    {
+      "id": "4762",
+      "title": "Entrada da Casa Verona",
+      "description": "Uma casa para conhecer de perto.",
+      "src": "assets/verona-ambiente-4762.mp4",
+      "poster": "assets/verona-ambiente-4762-poster.webp"
+    },
+    {
+      "id": "0504",
+      "title": "Varanda e vegetação",
+      "description": "Um passeio pelos detalhes da varanda.",
+      "src": "assets/verona-ambiente-0504.mp4",
+      "poster": "assets/verona-ambiente-0504-poster.webp"
+    },
+    {
+      "id": "0517",
+      "title": "Ambientes internos",
+      "description": "A escada e a arquitetura da casa.",
+      "src": "assets/verona-ambiente-0517.mp4",
+      "poster": "assets/verona-ambiente-0517-poster.webp"
+    },
+    {
+      "id": "0510",
+      "title": "Detalhes da iluminação",
+      "description": "Um olhar para os acabamentos dos ambientes.",
+      "src": "assets/verona-ambiente-0510.mp4",
+      "poster": "assets/verona-ambiente-0510-poster.webp"
+    },
+    {
+      "id": "0520",
+      "title": "Luz e atmosfera",
+      "description": "Os detalhes de iluminação da Casa Verona.",
+      "src": "assets/verona-ambiente-0520.mp4",
+      "poster": "assets/verona-ambiente-0520-poster.webp"
+    },
+    {
+      "id": "0494",
+      "title": "Estrutura de apoio",
+      "description": "Conheça também os espaços de apoio da casa.",
+      "src": "assets/verona-ambiente-0494.mp4",
+      "poster": "assets/verona-ambiente-0494-poster.webp"
     }
   ]
 }
