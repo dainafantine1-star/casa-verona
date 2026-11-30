@@ -18,3 +18,6 @@
 .filters button[aria-pressed=true],.arrow,.favorite[aria-pressed=true],.album-bottom .favorite[aria-pressed=true]{background:#453830;color:#fff}
 .album-track:focus-visible,.thumb-track>button[aria-current=true]{outline-color:#98795f}
 .video-caption{background:rgba(40,30,24,.76)}.whatsapp{background:#178a48;color:#fff}
+
+/* Tour enviado pela Casa Verona: formato vertical completo, sem cortes. */
+.house-tour{width:min(100%,480px);margin:0 auto}.tour-player{position:relative;background:#302721}.house-tour video{display:block;width:100%;height:auto;max-height:78svh;aspect-ratio:480/854;object-fit:contain;background:#302721}.tour-play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;border:0;background:rgba(25,20,16,.25);color:#fff;text-shadow:0 1px 5px #241d19;font-size:17px;padding:24px}.tour-play>span{display:grid;place-items:center;border:1px solid rgba(255,255,255,.8);border-radius:50%;width:72px;height:72px;font-size:28px;padding-left:4px;background:rgba(69,56,48,.65)}.tour-play[hidden]{display:none}.house-tour figcaption{margin-top:14px;font-size:14px}.house-tour #tour-status{display:block;margin-top:6px}@media(max-width:700px){.house-tour{max-width:420px}.house-tour video{max-height:75svh}.tour-play{font-size:16px}}

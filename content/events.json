@@ -821,12 +821,12 @@
       "category": "Mini weddings",
       "description": "Uma seleção de momentos e detalhes desta celebração na Casa Verona. Salve as fotos que combinam com o que vocês imaginam.",
       "cover": {
-        "id": "1dSoymJqEVI1yRDY5LW15p9uHpN2wn9xo",
-        "reference": "IMG_3155.jpg",
-        "width": 2268,
-        "height": 4032,
-        "small": "assets/1dSoymJqEVI1yRDY5LW15p9uHpN2wn9xo-small.webp",
-        "large": "assets/1dSoymJqEVI1yRDY5LW15p9uHpN2wn9xo-large.webp",
+        "id": "187sJGKWSZl-cgIOxbgAB-NVSNHS9UYWy",
+        "reference": "IMG_3158.jpg",
+        "width": 2160,
+        "height": 3894,
+        "small": "assets/187sJGKWSZl-cgIOxbgAB-NVSNHS9UYWy-small.webp",
+        "large": "assets/187sJGKWSZl-cgIOxbgAB-NVSNHS9UYWy-large.webp",
         "alt": "Celebração de J&L na Casa Verona"
       },
       "photos": [
@@ -1230,122 +1230,6 @@
           "small": "assets/1PQbXrDnxMoTS9d4MFERZw-3lVgKENYnU-small.webp",
           "large": "assets/1PQbXrDnxMoTS9d4MFERZw-3lVgKENYnU-large.webp",
           "alt": "Celebração de J&P na Casa Verona"
-        }
-      ]
-    },
-    {
-      "id": "m-r",
-      "name": "M&R",
-      "category": "Mini weddings",
-      "description": "Uma seleção de momentos e detalhes desta celebração na Casa Verona. Salve as fotos que combinam com o que vocês imaginam.",
-      "cover": {
-        "id": "1ZOLcZzIabtN-Dh5LJSXciRr793QXe7q3",
-        "reference": "copy_244275F2-EC83-4D71-AC95-999BCB6ADC88.jpeg",
-        "width": 2268,
-        "height": 4032,
-        "small": "assets/1ZOLcZzIabtN-Dh5LJSXciRr793QXe7q3-small.webp",
-        "large": "assets/1ZOLcZzIabtN-Dh5LJSXciRr793QXe7q3-large.webp",
-        "alt": "Celebração de M&R na Casa Verona"
-      },
-      "photos": [
-        {
-          "id": "1ZOLcZzIabtN-Dh5LJSXciRr793QXe7q3",
-          "reference": "copy_244275F2-EC83-4D71-AC95-999BCB6ADC88.jpeg",
-          "width": 2268,
-          "height": 4032,
-          "small": "assets/1ZOLcZzIabtN-Dh5LJSXciRr793QXe7q3-small.webp",
-          "large": "assets/1ZOLcZzIabtN-Dh5LJSXciRr793QXe7q3-large.webp",
-          "alt": "Celebração de M&R na Casa Verona"
-        },
-        {
-          "id": "1YHtFkNVl1A4dMPskambjCG5ruqIfmUy9",
-          "reference": "IMG_8849.PNG",
-          "width": 1179,
-          "height": 2087,
-          "small": "assets/1YHtFkNVl1A4dMPskambjCG5ruqIfmUy9-small.webp",
-          "large": "assets/1YHtFkNVl1A4dMPskambjCG5ruqIfmUy9-large.webp",
-          "alt": "Celebração de M&R na Casa Verona"
-        },
-        {
-          "id": "12H0Os-Mv0eWHqxMYxaRgaLYXVQ1GyGwy",
-          "reference": "IMG_8879.PNG",
-          "width": 1179,
-          "height": 2556,
-          "small": "assets/12H0Os-Mv0eWHqxMYxaRgaLYXVQ1GyGwy-small.webp",
-          "large": "assets/12H0Os-Mv0eWHqxMYxaRgaLYXVQ1GyGwy-large.webp",
-          "alt": "Celebração de M&R na Casa Verona"
-        },
-        {
-          "id": "1UcUXj7ky5z-onoXMjxappiRyoB4gDnWk",
-          "reference": "copy_036A59AE-E985-49E9-9567-0A02E241E676.jpeg",
-          "width": 2268,
-          "height": 4032,
-          "small": "assets/1UcUXj7ky5z-onoXMjxappiRyoB4gDnWk-small.webp",
-          "large": "assets/1UcUXj7ky5z-onoXMjxappiRyoB4gDnWk-large.webp",
-          "alt": "Celebração de M&R na Casa Verona"
-        },
-        {
-          "id": "1sCmgDIvFZvX-p_yRP1T84MjVdmVTq__B",
-          "reference": "copy_03BD4C9C-9172-465B-8E63-4EEFC435C86E.jpeg",
-          "width": 1180,
-          "height": 2034,
-          "small": "assets/1sCmgDIvFZvX-p_yRP1T84MjVdmVTq__B-small.webp",
-          "large": "assets/1sCmgDIvFZvX-p_yRP1T84MjVdmVTq__B-large.webp",
-          "alt": "Celebração de M&R na Casa Verona"
-        },
-        {
-          "id": "13BfXYJmyfMZwwbWxQTqEeoFLm81Rdg-N",
-          "reference": "copy_2289DD14-3896-480D-BD3F-95FCE8557CBC.jpeg",
-          "width": 2268,
-          "height": 4032,
-          "small": "assets/13BfXYJmyfMZwwbWxQTqEeoFLm81Rdg-N-small.webp",
-          "large": "assets/13BfXYJmyfMZwwbWxQTqEeoFLm81Rdg-N-large.webp",
-          "alt": "Celebração de M&R na Casa Verona"
-        },
-        {
-          "id": "18OM19jHMv6YDEy28CHyYu4Ce_AHh_4WU",
-          "reference": "copy_6439C422-4136-4EAE-B329-619273665AAB.jpeg",
-          "width": 2268,
-          "height": 4032,
-          "small": "assets/18OM19jHMv6YDEy28CHyYu4Ce_AHh_4WU-small.webp",
-          "large": "assets/18OM19jHMv6YDEy28CHyYu4Ce_AHh_4WU-large.webp",
-          "alt": "Celebração de M&R na Casa Verona"
-        },
-        {
-          "id": "1DoPUgywCMMyjdB7t6jolrrzKxGfVevET",
-          "reference": "copy_7F8E3D02-D278-4412-AB14-61B8DA93E88A.jpeg",
-          "width": 2268,
-          "height": 4032,
-          "small": "assets/1DoPUgywCMMyjdB7t6jolrrzKxGfVevET-small.webp",
-          "large": "assets/1DoPUgywCMMyjdB7t6jolrrzKxGfVevET-large.webp",
-          "alt": "Celebração de M&R na Casa Verona"
-        },
-        {
-          "id": "1SFz_R1rUJ6wRcSVpOYy1sEZdE4EjDMso",
-          "reference": "copy_9149C90D-9B66-43BF-B549-79D09FE9EDD4.jpeg",
-          "width": 2268,
-          "height": 4032,
-          "small": "assets/1SFz_R1rUJ6wRcSVpOYy1sEZdE4EjDMso-small.webp",
-          "large": "assets/1SFz_R1rUJ6wRcSVpOYy1sEZdE4EjDMso-large.webp",
-          "alt": "Celebração de M&R na Casa Verona"
-        },
-        {
-          "id": "1_c8gUa-k0oC6Tr8mSMWBsEE92GLvTbAa",
-          "reference": "copy_B51FC800-AC4F-4B9C-9519-BF93097FDBCA.jpeg",
-          "width": 2268,
-          "height": 4032,
-          "small": "assets/1_c8gUa-k0oC6Tr8mSMWBsEE92GLvTbAa-small.webp",
-          "large": "assets/1_c8gUa-k0oC6Tr8mSMWBsEE92GLvTbAa-large.webp",
-          "alt": "Celebração de M&R na Casa Verona"
-        },
-        {
-          "id": "1pPSpjwq9kby5Fp_r6yagsTnuvUf0btuT",
-          "reference": "copy_C7C61137-40E1-4AB2-9D1F-DD959A3ECB30.jpeg",
-          "width": 1180,
-          "height": 1818,
-          "small": "assets/1pPSpjwq9kby5Fp_r6yagsTnuvUf0btuT-small.webp",
-          "large": "assets/1pPSpjwq9kby5Fp_r6yagsTnuvUf0btuT-large.webp",
-          "alt": "Celebração de M&R na Casa Verona"
         }
       ]
     },
@@ -1913,7 +1797,11 @@
     }
   ],
   "heroVideo": {
-    "src": "assets/hero-verona.mp4",
-    "poster": "assets/hero-verona-poster.webp"
+    "src": "assets/casa-verona-capa.mp4",
+    "poster": "assets/casa-verona-tour-poster.webp"
+  },
+  "houseTour": {
+    "src": "assets/casa-verona-tour.mp4",
+    "poster": "assets/casa-verona-tour-poster.webp"
   }
 }
