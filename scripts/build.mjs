@@ -6,5 +6,5 @@ const dist = path.join(root, 'dist');
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist, { recursive: true });
 for (const file of ['index.html', 'globals.css', 'app.js', 'favicon.svg']) copyFileSync(path.join(root, file), path.join(dist, file));
-for (const directory of ['assets', 'content']) cpSync(path.join(root, directory), path.join(dist, directory), { recursive: true });
-console.log('Casa Verona: site gerado em dist/');
+cpSync(path.join(root, 'assets'), path.join(dist, 'assets'), { recursive: true });
+console.log('Recanto do Lago: site gerado em dist/');
