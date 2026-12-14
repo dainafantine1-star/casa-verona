@@ -1,10 +1,6 @@
-import { mkdirSync, copyFileSync, cpSync, rmSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
-import path from 'node:path';
-const root = fileURLToPath(new URL('../', import.meta.url));
-const dist = path.join(root, 'dist');
-rmSync(dist, { recursive: true, force: true });
-mkdirSync(dist, { recursive: true });
-for (const file of ['index.html', 'globals.css', 'app.js', 'favicon.svg']) copyFileSync(path.join(root, file), path.join(dist, file));
-cpSync(path.join(root, 'assets'), path.join(dist, 'assets'), { recursive: true });
-console.log('Recanto do Lago: site gerado em dist/');
+import { mkdir, copyFile, cp, rm } from 'node:fs/promises';
+await rm('dist', { recursive: true, force: true });
+await mkdir('dist', { recursive: true });
+for (const file of ['index.html', 'style.css', 'app.js']) await copyFile(file, 'dist/' + file);
+await cp('assets', 'dist/assets', { recursive: true });
+console.log('Tunnel: static site built in dist/');

@@ -1,19 +1,19 @@
-# Recanto do Lago Eventos
+# Tunnel — Eventos & Celebrações
 
-Site institucional responsivo para o Recanto do Lago Eventos, em Leopoldina/MG.
+Site institucional de eventos do Tunnel Restaurante e Pizzaria, com galeria, layout responsivo e formulário de orçamento via WhatsApp.
 
-## Recursos
+## Executar
 
-- seleção interativa por tipo de evento;
-- galeria horizontal com fotografias do perfil oficial;
-- apresentação do espaço e prova social;
-- formulário que encaminha o pedido de disponibilidade ao WhatsApp;
-- layout responsivo e acessível.
+Abra `index.html` ou sirva a pasta com um servidor HTTP local.
 
-## Desenvolvimento
+## Build
 
-```bash
+```sh
 npm run build
 ```
 
-O conteúdo pronto para publicação é gerado em `dist/`.
+A saída está em `dist/`. O projeto não exige dependências.
+
+## Hospedagem
+
+Configuração de publicação na Vercel incluída em `vercel.json`.
